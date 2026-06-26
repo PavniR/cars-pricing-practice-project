@@ -54,5 +54,4 @@ The dataset contains technical specifications and manufacturing details of used 
 
 ---
 *practice project*
-- Statistical Summaries & Data Visualization
-```
+
